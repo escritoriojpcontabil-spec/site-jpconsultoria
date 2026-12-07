@@ -335,7 +335,18 @@ section{padding-block:6rem}
 
 .menu a.menu-cert{background:var(--folha);color:var(--petroleo);padding:.35rem .8rem;border-radius:999px;font-weight:700}
 .menu a.menu-cert:hover{background:var(--linha);text-decoration:none}
-.cert-topo{padding-block:4.5rem}
+.cert-topo{padding-block:3.5rem 4.5rem}
+
+/* ---------- Destaque seguro estagiário ---------- */
+.destaque-seguro{padding-block:2.2rem 0;background:var(--folha)}
+.seguro-card{display:grid;grid-template-columns:auto 1fr auto;gap:1.4rem 1.8rem;align-items:center;background:linear-gradient(120deg,var(--sol),#D9B866);color:var(--tinta);border-radius:var(--radius-lg);padding:1.8rem 2rem;box-shadow:0 18px 40px -24px rgba(0,0,0,.45)}
+.seguro-icone{width:64px;height:64px;border-radius:16px;background:var(--tinta);display:grid;place-items:center}
+.seguro-icone svg{width:34px;height:34px;stroke:var(--sol);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.seguro-tag{display:inline-block;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;background:rgba(0,0,0,.12);padding:.2rem .7rem;border-radius:999px;margin-bottom:.4rem}
+.seguro-card h2{font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.seguro-card p{margin-top:.35rem;max-width:62ch;font-size:.98rem;color:#2A2416}
+.seguro-card .btn{background:var(--tinta);color:#fff}
+.seguro-card .btn:hover{background:#000}
 
 /* ---------- Certidões ---------- */
 .cert-tabela{width:100%;border-collapse:collapse;min-width:640px}
@@ -428,6 +439,7 @@ footer ul{list-style:none;padding:0;display:grid;gap:.4rem}
   .modos{grid-template-columns:1fr}
   .duvidas-sec .wrap{grid-template-columns:1fr;gap:2rem}
   .procuracao{grid-template-columns:1fr}
+  .seguro-card{grid-template-columns:1fr;padding:1.5rem}
   .nfse-nacional{grid-template-columns:1fr}
   .passos{grid-template-columns:repeat(2,1fr)}
   .acessos,.acessos.consultas,.cliente-grade,.municipios{grid-template-columns:repeat(2,1fr)}
@@ -523,6 +535,7 @@ footer ul{list-style:none;padding:0;display:grid;gap:.4rem}
           <li><a href="#sefaz">SEFAZ de todos os estados<small>Os 27 estados do Brasil</small></a></li>
           <li><a href="#consultas">Consultas fiscais e judiciais<small>Inscrição estadual, NCM e processos TJPE</small></a></li>
           <li><a href="#portais">Notas fiscais e prefeituras<small>NFS-e Nacional e portais municipais</small></a></li>
+          <li><a href="https://seguroparaestagiario.com/#planos" target="_blank" rel="noopener">Seguro para estagiário<small>Seguro obrigatório da Lei do Estágio</small></a></li>
           <li><a href="#mei">Serviços do MEI<small>DAS, declaração anual, abertura e baixa</small></a></li>
           <li><a href="#certidoes">Certidões<small>Federal, FGTS, trabalhista, estadual, municipal e TJPE</small></a></li>
         </ul>
@@ -595,6 +608,21 @@ footer ul{list-style:none;padding:0;display:grid;gap:.4rem}
             <div class="bolha">Prontinho! Vence dia 20. 😉<small>09:14</small></div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEGURO ESTAGIÁRIO -->
+  <section class="destaque-seguro" aria-labelledby="titulo-seguro">
+    <div class="wrap">
+      <div class="seguro-card">
+        <span class="seguro-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v5c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6l-8-3Z"/><path d="M9.5 10.5h5M12 8v5"/></svg></span>
+        <div>
+          <span class="seguro-tag">Tem estagiário?</span>
+          <h2 id="titulo-seguro">Seguro obrigatório para estagiário</h2>
+          <p>A Lei do Estágio (Lei nº 11.788/2008) exige que a empresa contrate seguro contra acidentes pessoais para cada estagiário. Veja os planos e contrate online, com emissão rápida.</p>
+        </div>
+        <a class="btn btn-sol" href="https://seguroparaestagiario.com/#planos" target="_blank" rel="noopener">Ver planos de seguro</a>
       </div>
     </div>
   </section>
@@ -1172,6 +1200,7 @@ footer ul{list-style:none;padding:0;display:grid;gap:.4rem}
         <li><a href="#sefaz">SEFAZ em todo o Brasil</a></li>
         <li><a href="#portais">Portal do Contribuinte e NFS-e</a></li>
         <li><a href="#mei">Tudo para o MEI</a></li>
+        <li><a href="https://seguroparaestagiario.com/#planos" target="_blank" rel="noopener">Seguro para estagiário</a></li>
         <li><a href="#reforma">Reforma Tributária</a></li>
         <li><a href="#acessos">Acessos rápidos</a></li>
         <li><a href="#empresa">A empresa</a></li>
